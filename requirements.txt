@@ -1,0 +1,4 @@
+numpy>=1.26
+torch>=2.2
+highway-env>=1.10
+gymnasium>=1.1
